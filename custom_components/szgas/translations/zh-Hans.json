@@ -1,0 +1,25 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "description": "输入燃气客户号（缴费单/公众号「我的」里可查，纯数字）。",
+        "data": {
+          "custid": "客户号",
+          "scan_interval": "刷新间隔（秒）"
+        }
+      }
+    },
+    "error": {
+      "custid": "客户号验证失败，请核对"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "data": {
+          "scan_interval": "刷新间隔（秒）"
+        }
+      }
+    }
+  }
+}

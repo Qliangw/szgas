@@ -1,0 +1,10 @@
+{
+  "domain": "szgas",
+  "name": "Suzhou Gas",
+  "codeowners": ["@Qliangw"],
+  "config_flow": true,
+  "icon": "brand/icon.png",
+  "integration_type": "service",
+  "iot_class": "cloud_polling",
+  "version": "0.1.0"
+}
