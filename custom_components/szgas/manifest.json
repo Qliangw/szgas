@@ -1,6 +1,6 @@
 {
   "domain": "szgas",
-  "name": "Suzhou Gas",
+  "name": "苏州燃气",
   "codeowners": ["@Qliangw"],
   "config_flow": true,
   "icon": "brand/icon.png",

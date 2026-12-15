@@ -2,7 +2,7 @@
 
 <img src="custom_components/szgas/brand/icon.png" width="120" alt="logo"/>
 
-# 🔥 苏州燃气 · Suzhou Gas
+# 🔥 苏州燃气
 
 **Home Assistant 自定义集成 · 非官方**
 
@@ -45,7 +45,7 @@
 
 1. HACS → 右下角 **⋯ → 自定义仓库**
 2. 填入 `https://github.com/Qliangw/szgas`，类别选 **Integration** → 添加
-3. 搜索 **Suzhou Gas** → 下载 → 重启 Home Assistant
+3. 搜索 **苏州燃气** → 下载 → 重启 Home Assistant
 
 ### 方式二：手动
 
@@ -64,7 +64,7 @@ config/custom_components/szgas/
 
 ## ⚙️ 配置
 
-1. **设置 → 设备与服务 → 添加集成** → 搜索 **Suzhou Gas**
+1. **设置 → 设备与服务 → 添加集成** → 搜索 **苏州燃气**
 2. 输入**客户号**（纯数字，燃气缴费单上有；或在「苏州燃气」微信公众号 → 我的 里查看）
 3. 完成 —— 设备「苏州燃气」及 4 个传感器就绪
 
